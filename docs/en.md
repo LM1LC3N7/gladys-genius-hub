@@ -178,3 +178,5 @@ The cloud API v1 (my.geniushub.co.uk), the schedules (timer and footprint
 programmes), the "My House" manager zone and the house-wide modes, the
 groups, the OpenTherm boiler add-on, the issues as separate devices,
 commands on the devices themselves (plugs, valves). See `TODO.md`.
+
+Genius Hub and its logo are trademarks of Heat Genius Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Heat Genius Ltd.

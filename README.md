@@ -36,3 +36,5 @@ local HTTP server (`test/realclock.test.js`). Nothing touches the network.
 ## License
 
 Apache-2.0 (`LICENSE`). Ported logic: `THIRD_PARTY_NOTICES.md`.
+
+Genius Hub and its logo are trademarks of Heat Genius Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Heat Genius Ltd.

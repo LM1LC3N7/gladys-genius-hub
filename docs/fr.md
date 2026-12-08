@@ -189,3 +189,5 @@ L'API cloud v1 (my.geniushub.co.uk), les programmes (timer et footprint), la
 zone « My House » et les modes de toute la maison, les groupes, le module
 OpenTherm de la chaudière, les anomalies en appareils séparés, les commandes
 sur les appareils eux-mêmes (prises, vannes). Voir `TODO.md`.
+
+Genius Hub et son logo sont des marques de Heat Genius Ltd. Cette intégration est non officielle, sans lien avec Heat Genius Ltd ni approuvée par Heat Genius Ltd.

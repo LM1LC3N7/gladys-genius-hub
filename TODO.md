@@ -125,3 +125,4 @@ up to date at the end of every milestone.
   publishes no temperature; a channel takes its node's `lastComms`; a
   device without any is sent on change only (no heartbeat).
 - The template's demo files were removed with `git rm`.
+- 2026-12-08 — Logo: permitted; https://www.geniushub.co.uk/ header logo (wp-content/uploads/Logo-Long.svg, also the Organization logo and shown in the press kit https://www.geniushub.co.uk/press-kit/ 'Logo / Icon' section, copied as is to assets/logo.svg); terms https://www.geniushub.co.uk/terms-and-conditions/ only a general content clause ('unless otherwise indicated on the Website'); holder read there: Heat Genius Ltd, 41 Hylton Street, Birmingham.

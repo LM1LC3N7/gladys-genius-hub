@@ -66,3 +66,5 @@ queue, the sticky guard) come from the sibling integrations
 [gladys-iskra](https://github.com/LM1LC3N7/gladys-iskra) and
 [gladys-compit](https://github.com/LM1LC3N7/gladys-compit), same project,
 Apache-2.0.
+
+Genius Hub and its logo are trademarks of Heat Genius Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Heat Genius Ltd.
